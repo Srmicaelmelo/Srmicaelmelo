@@ -2,7 +2,7 @@
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
 💻 Desenvolvedor em formação
-☁️ Interessado em **Cloud Computing, AWS, Desenvolvimento de Software e Inteligência Artificial**
+☁️ Interessado em **Cloud Computing, AWS, Desenvolvimento de Software, Inteligência Artificial e CyberSecurity **
 
 Atualmente estou desenvolvendo meus conhecimentos através de estudos e projetos práticos, explorando diferentes tecnologias e buscando evoluir constantemente na área de tecnologia.
 
